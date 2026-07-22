@@ -1,6 +1,7 @@
-# unity-3d-rock-paper-scissors-arena
-A 3D modular arena combat game built in Unity (C#) featuring dynamic, adaptive finite state machine (FSM) AI agents governed by Rock-Paper-Scissors transformation rules.
 # 3D Rock-Paper-Scissors Combat Arena 🤖✊✋✌️
+A 3D modular arena combat game built in Unity (C#) featuring dynamic, adaptive finite state machine (FSM) AI agents governed by Rock-Paper-Scissors transformation rules.
+
+## https://liverpool.instructuremedia.com/embed/ecdc0b68-ef36-4850-a924-5a1b80e6143a
 
 > **MSc Dissertation Project** | **University of Liverpool (Graduated with Merit)**
 > **Developer:** Santhosh Banoth
@@ -76,3 +77,4 @@ The architecture features randomly spawning power-up nodes managed asynchronousl
 ├── start_menu.png              # Embedded Interface Screenshot
 ├── gameplay.png                # Embedded Interface Screenshot
 └── end_screen.png              # Embedded Interface Screenshot
+```
